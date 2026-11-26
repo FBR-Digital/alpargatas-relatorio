@@ -1000,9 +1000,9 @@
         });
 
         // Métricas globais
-        let done = 0, prog = 0, blk = 0, tot = 0;
+        let done = 0, prog = 0, blk = 0, tot = 20;
         tarefas.forEach(t => {
-          tot++;
+          // tot++;
           const s = normalizeStatus(t["status"] || "");
           if (s === "done") done++;
           else if (s === "inprogress") prog++;
